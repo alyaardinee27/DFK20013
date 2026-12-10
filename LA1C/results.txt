@@ -1,24 +1,24 @@
 LA1C RESULTS — Plain HTML vs Bootstrap
 Name / class: ALYA ARDINEE BINTI MOHD ROZAIMIE (DIT2D)
 
-Part     | What changed with Bootstrap        | Classes that did it
-Buttons  |                                    |
-Card     |                                    |
-Table    |                                    |
-Grid     |                                    |
-Navbar   |                                    |
-Alert    |                                    |
-Modal    |                                    |
+Part     | What changed with Bootstrap                                               | Classes that did it
+Buttons  | Buttons became more attractive with colours, padding and rounded corners. | btn, btn-primary
+Card     | Content was arranged in a neat box with spacing and shadow.               | card, card-body, card-title
+Table    | The table became more organised and easier to read.                       | table, table-striped
+Grid     | Content became responsive and arranged in columns.                        | container, row, col-md-6
+Navbar   | Navigation menu became more organised and responsive.                     | navbar, navbar-expand-lg, navbar-dark
+Alert    | Alert messages became colourful and more noticeable.                      | alert, alert-success
+Modal    | A popup window appeared when the button was clicked.                      | modal, modal-dialog, modal-content
 
 At phone width (375 px):
-- Plain blocks     :
-- Bootstrap blocks :
+- Plain blocks     :Blocks appeared without responsive styling.
+- Bootstrap blocks :Blocks adjusted to the smaller screen.
 
 Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
--
+- Modal and Navbar toggler
 
 Which classes made the biggest difference, and why?
--
+-The grid classes (container, row and col-md-6) made the biggest difference because they helped arrange content properly and made the layout responsive on different screen sizes.
 
 One situation where Bootstrap might not be the best choice:
--
+-Bootstrap might not be the best choice when creating a website that requires a unique design because its default styles may make the website look similar to other websites.
